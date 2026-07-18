@@ -1,0 +1,35 @@
+{
+  "name": "Superstore Monochrome Gold",
+  "dataColors": ["#1A1A1A", "#4D4D4D", "#8C8C8C", "#BFBFBF", "#C9A227", "#9C7D1D", "#2E2E2E", "#D9D9D9"],
+  "background": "#FFFFFF",
+  "foreground": "#1A1A1A",
+  "tableAccent": "#C9A227",
+  "good": "#4D4D4D",
+  "neutral": "#8C8C8C",
+  "bad": "#C9A227",
+  "maximum": "#1A1A1A",
+  "center": "#8C8C8C",
+  "minimum": "#EDEDED",
+  "null": "#D9D9D9",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } } }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#D0D0D0" } }, "radius": 8 }],
+        "title": [{
+          "show": true,
+          "fontColor": { "solid": { "color": "#1A1A1A" } },
+          "background": { "solid": { "color": "#FFFFFF" } },
+          "fontSize": 12,
+          "bold": true
+        }],
+        "outspacePane": [{ "backgroundColor": { "solid": { "color": "#1A1A1A" } } }]
+      }
+    }
+  },
+  "textClasses": {
+    "title": { "fontSize": 24, "fontFace": "Segoe UI Semibold", "color": "#1A1A1A" },
+    "header": { "fontSize": 14, "fontFace": "Segoe UI Semibold", "color": "#1A1A1A" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#4D4D4D" }
+  }
+}
